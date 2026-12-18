@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Village Artisan Yarns</title>
+<meta name="description" content="Merino, alpaca and cashmere blend yarn, crochet tools and kits, digital patterns, and lessons from Village Artisan Yarns.">
+<meta name="theme-color" content="#f2f1ee">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Village Artisan">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="brand" href="#/">Village Artisan Yarns</a>
+  <nav class="tabs" aria-label="Main">
+    <a href="#/" data-route="shop"><span class="ico" aria-hidden="true">&#9707;</span>Shop</a>
+    <a href="#/patterns" data-route="patterns"><span class="ico" aria-hidden="true">&#9636;</span>Patterns</a>
+    <a href="#/learn" data-route="learn"><span class="ico" aria-hidden="true">&#9998;</span>Learn</a>
+    <a href="#/journal" data-route="journal"><span class="ico" aria-hidden="true">&#9776;</span>Journal</a>
+  </nav>
+  <button class="bag-btn" id="bag-btn" type="button" aria-label="Open shopping bag">Bag <span id="bag-count">0</span></button>
+</header>
+
+<main id="main" tabindex="-1"></main>
+
+<footer class="foot">
+  <p>Village Artisan Yarns</p>
+  <p><a id="account-link" href="#">Your account and orders</a></p>
+</footer>
+
+<div class="back" id="back" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Shopping bag" hidden>
+  <div class="drawer-head"><h2>Your bag</h2><button type="button" id="drawer-close" aria-label="Close bag">Close</button></div>
+  <div class="drawer-body" id="drawer-body"></div>
+  <div class="drawer-foot" id="drawer-foot"></div>
+</aside>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/config.js"></script>
+<script src="js/content.js"></script>
+<script src="js/shopify.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
